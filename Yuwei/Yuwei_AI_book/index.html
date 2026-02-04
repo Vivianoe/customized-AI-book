@@ -10,6 +10,11 @@
 <script type="text/javascript" src="../../extras/jquery.mousewheel.min.js"></script>
 <script type="text/javascript" src="../../extras/modernizr.2.5.3.min.js"></script>
 <script type="text/javascript" src="../../lib/hash.js"></script>
+<link rel="stylesheet" href="css/jquery.ui.css">
+<link rel="stylesheet" href="css/jquery.ui.html4.css">
+<link rel="stylesheet" href="css/steve-jobs-html4.css">
+<link rel="stylesheet" href="css/steve-jobs.css">
+
 </head>
 <body>
 
@@ -291,11 +296,13 @@ yepnope({
 	test : Modernizr.csstransforms,
 	yep: ['../../lib/turn.min.js'],
 	nope: ['../../lib/turn.html4.min.js', 'css/jquery.ui.html4.css', 'css/steve-jobs-html4.css'],
-	both: ['js/steve-jobs.js', 'css/jquery.ui.css', 'css/steve-jobs.css'],
+	both: ['css/jquery.ui.css', 'css/steve-jobs.css'],
 	complete: loadApp
 });
 
 </script>
+
+<script type="text/javascript" src="js/steve-jobs.js"></script>
 
 </body>
 </html>

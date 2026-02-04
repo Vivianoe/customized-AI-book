@@ -32,7 +32,8 @@ function loadPage(page) {
 
 	$.ajax({url: 'pages/page' + page + '.html'}).
 		done(function(pageHtml) {
-			$('.sj-book .p' + page).html(pageHtml.replace('samples/steve-jobs/', ''));
+			var normalized = pageHtml.replace(/samples\/steve-jobs\//g, 'Yuwei/Yuwei_AI_book/');
+			$('.sj-book .p' + page).html(normalized);
 		});
 
 }
